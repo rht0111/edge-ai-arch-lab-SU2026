@@ -4,7 +4,7 @@ Hands-on session of the invited lecture *How Transformers reshape computer
 architecture*, Sorbonne Université, "Hot Topics" series, session 9, on
 Tuesday 8 December 2026 from 13:45 to 18:00.
 
-[Launch the labs in your browser](https://rht0111.github.io/edge-ai-arch-lab/lite/lab/index.html?path=lab0_profile.ipynb){ .md-button .md-button--primary }
+[Launch the labs in your browser](https://rht0111.github.io/edge-ai-arch-lab-SU2026/lite/lab/index.html?path=lab0_profile.ipynb){ .md-button .md-button--primary }
 [Setup and other ways to run](setup.md){ .md-button }
 
 ## The scenario
@@ -61,5 +61,5 @@ predicting a real chip, and part of the exercise is to say where they are wrong.
 ## Source and licence
 
 Code, notebooks and this site are on
-[GitHub](https://github.com/rht0111/edge-ai-arch-lab). Code is under the MIT
+[GitHub](https://github.com/rht0111/edge-ai-arch-lab-SU2026). Code is under the MIT
 licence, and text and figures are under CC BY 4.0.

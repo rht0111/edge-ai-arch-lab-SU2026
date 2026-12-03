@@ -1,9 +1,9 @@
 site_name: Edge AI Architecture Lab
 site_description: Hands-on lab on Transformer accelerators for edge devices
 site_author: Rohit Prasad
-site_url: https://rht0111.github.io/edge-ai-arch-lab/
-repo_url: https://github.com/rht0111/edge-ai-arch-lab
-repo_name: rht0111/edge-ai-arch-lab
+site_url: https://rht0111.github.io/edge-ai-arch-lab-SU2026/
+repo_url: https://github.com/rht0111/edge-ai-arch-lab-SU2026
+repo_name: rht0111/edge-ai-arch-lab-SU2026
 edit_uri: ""
 copyright: >
   Rohit Prasad, CEA-LIST.

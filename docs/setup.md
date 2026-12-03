@@ -55,7 +55,7 @@ Here is what you will see in these labs.
 There is nothing to install. Python runs inside your browser tab. Use a
 recent Firefox, Chrome or Edge, and not a private window, which forgets your work.
 
-1. Open **[the lab environment](https://rht0111.github.io/edge-ai-arch-lab/lite/lab/index.html?path=lab0_profile.ipynb)**.
+1. Open **[the lab environment](https://rht0111.github.io/edge-ai-arch-lab-SU2026/lite/lab/index.html?path=lab0_profile.ipynb)**.
    JupyterLab appears, with a file list on the left (the five labs) and the
    open notebook on the right.
 2. Wait until the circle at the top right of the notebook, next to
@@ -125,8 +125,8 @@ open the *Terminal* app, and on Windows open *Anaconda Prompt* or *PowerShell*.
 ### Step 1. Get the files
 
 ```bash
-git clone https://github.com/rht0111/edge-ai-arch-lab.git
-cd edge-ai-arch-lab
+git clone https://github.com/rht0111/edge-ai-arch-lab-SU2026.git
+cd edge-ai-arch-lab-SU2026
 ```
 
 If you do not have git, click **Code → Download ZIP** on the GitHub page,
@@ -154,7 +154,7 @@ source .venv/bin/activate          # on Windows, .venv\Scripts\activate
 ```
 
 Your prompt now starts with `(.venv)`. Next time, only the `source` line is
-needed, from inside the `edge-ai-arch-lab` folder.
+needed, from inside the `edge-ai-arch-lab-SU2026` folder.
 
 !!! warning "Do not mix the two"
     Never have `(base)` and `(.venv)` active at the same time, and never run

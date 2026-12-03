@@ -4,8 +4,8 @@ Hands-on lab for the invited lecture *How Transformers reshape computer
 architecture* (Sorbonne Université, "Hot Topics" series, session 9,
 Tuesday 8 December 2026, 13:45 to 18:00).
 
-* Course site https://rht0111.github.io/edge-ai-arch-lab/
-* Labs in the browser, with nothing to install, https://rht0111.github.io/edge-ai-arch-lab/lite/lab/index.html?path=lab0_profile.ipynb
+* Course site https://rht0111.github.io/edge-ai-arch-lab-SU2026/
+* Labs in the browser, with nothing to install, https://rht0111.github.io/edge-ai-arch-lab-SU2026/lite/lab/index.html?path=lab0_profile.ipynb
 
 The lecture covers why GEMM dominates Transformer compute, why memory movement
 and non-linear operations matter more than their FLOPs suggest, and the
@@ -40,15 +40,15 @@ files before closing the tab if you want to keep them.
 **C. On your own computer** (Python 3.10 or newer), in a fresh environment.
 
 ```bash
-git clone https://github.com/rht0111/edge-ai-arch-lab.git
-cd edge-ai-arch-lab
+git clone https://github.com/rht0111/edge-ai-arch-lab-SU2026.git
+cd edge-ai-arch-lab-SU2026
 conda create -n edgeai python=3.12 -y && conda activate edgeai   # or python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[lab,dev]"
 jupyter lab labs/
 ```
 
 New to notebooks, or something fails? The
-[setup page](https://rht0111.github.io/edge-ai-arch-lab/setup/) walks through
+[setup page](https://rht0111.github.io/edge-ai-arch-lab-SU2026/setup/) walks through
 all three ways step by step and lists the common errors, including those seen
 on university PCs.
 
